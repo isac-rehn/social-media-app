@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "537370070150",
+    "project_id": "loopyn-c602f",
+    "storage_bucket": "loopyn-c602f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:537370070150:android:9f16a27dc05d9220459507",
+        "android_client_info": {
+          "package_name": "com.example.socialmediaapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "537370070150-vvriapqb7a8vinso6fchsrqrlpj54jbv.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.socialmediaapp",
+            "certificate_hash": "32e88f3c795b3d690314d86e8692a926d4414d9d"
+          }
+        },
+        {
+          "client_id": "537370070150-ol3mmdhpks2g4o7l3n3heev6vlra654n.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAo9xFhWjt2vHmKtSIXbx3e-oTqs6LAEbY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "537370070150-ol3mmdhpks2g4o7l3n3heev6vlra654n.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "537370070150-3n1rc8je0bbg6bmvg8j5dk5os03ebepd.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.socialmediaapp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
